@@ -1,0 +1,8 @@
+{
+  "Best model by RMSE": "Stacked_Ensemble",
+  "Best model by MAE": "Stacked_Ensemble",
+  "Best model by MAPE": "Stacked_Ensemble",
+  "Best model by R2": "Stacked_Ensemble",
+  "Best model by directional accuracy": "GRU",
+  "Final recommended model": "Stacked_Ensemble"
+}

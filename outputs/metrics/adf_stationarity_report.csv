@@ -1,0 +1,2 @@
+ADF_Statistic_Close,ADF_pvalue_Close,ADF_Statistic_LogDiff,ADF_pvalue_LogDiff,Close_Is_Stationary,LogDiff_Is_Stationary
+0.2905696799951226,0.9769076680972304,-15.717107046081848,1.3377029756137777e-28,False,True

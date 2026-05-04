@@ -1,0 +1,8 @@
+{
+  "ADF_Statistic_Close": 0.2905696799951226,
+  "ADF_pvalue_Close": 0.9769076680972304,
+  "ADF_Statistic_LogDiff": -15.717107046081848,
+  "ADF_pvalue_LogDiff": 1.3377029756137777e-28,
+  "Close_Is_Stationary": false,
+  "LogDiff_Is_Stationary": true
+}
