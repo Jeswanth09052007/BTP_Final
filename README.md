@@ -205,9 +205,6 @@ The code saves all major plots inside `plots/`, including:
 - Ensemble comparison plot
 - Prediction error / metric heatmap
 
-## Viva Explanation
-
-This project follows a professional time-series workflow. First, the raw NIFTY50 data is cleaned and sorted by date. Technical indicators are created to help neural networks understand market behaviour beyond only the close price. The data is split chronologically to prevent future leakage. ARIMA is used as a statistical baseline because it models autocorrelation in close prices. RNN, CNN, LSTM, GRU, and BiLSTM are trained independently to compare different neural architectures. The hierarchical deep learning model combines CNN feature extraction with LSTM/GRU sequence learning. Finally, ensemble models combine the predictions of all individual models using simple averaging, validation-RMSE weighting, and stacked regression. The final recommended model is selected using an aggregate ranking across error, fit, and directional metrics.
 
 ## Important Note
 
